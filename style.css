@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(115, 47, 157);
+    color: black;
+    margin: 0;
+    text-align: center;
+
+}
+
+header {
+    font-size: xx-large;
+}
+
+text {
+    text-align: center;
+    font-size: 150%;
+    font-weight: bolder;
+}
+
+.flexcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
